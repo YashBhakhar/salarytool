@@ -67,7 +67,3 @@
   Tests
 
   npm run test
-
-  **Step 4: About box**
-  - **Description:** `HR salary dashboard for 10,000 employees — React, React Query, Express, SQLite, TypeScript monorepo with Vitest`
-  - **Topics:** `react` `typescript` `express` `sqlite` `react-query` `tailwindcss` `vitest` `monorepo` `dashboard`
